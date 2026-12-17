@@ -19,7 +19,7 @@ def parse_html(file_path: str):
                 
             # 2. Extract Text
             text = soup.get_text(separator="\n")
-            
+              
             # 3. Clean Whitespace (Collapse multiple newlines)
             lines = (line.strip() for line in text.splitlines())
             chunks = (phrase.strip() for line in lines for phrase in line.split("  "))
